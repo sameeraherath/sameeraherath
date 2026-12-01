@@ -6,7 +6,7 @@ Full-Stack Software Engineer focused on **backend development** and **cloud-nati
 
 - **Languages:** TypeScript, JavaScript (ES6+), Java, SQL
 - **Front-End:** Next.js, React.js
-- **Back-End:** Node.js, Express.js, Spring Boot, FastAPI
+- **Back-End:** Node.js, Express.js, Spring Boot
 - **Databases:** PostgreSQL, MongoDB, Supabase, Firebase
 - **Cloud & DevOps:** AWS (S3, Lambda, SQS, EC2, Amplify, CloudWatch), Docker, GitHub Actions, CI/CD
 
